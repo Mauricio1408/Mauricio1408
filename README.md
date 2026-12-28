@@ -1,47 +1,18 @@
-# **Hello there!** 👋
+# Hi, I'm Mauricio
 
+I'm a product design engineer in Iloilo, Philippines. I take products from user research to working code.
 
+**[See my portfolio](https://mauriciomanuelbergancia.web.app)** · [LinkedIn](https://www.linkedin.com/in/mauricio-manuel-bergancia-47202a318/) · [Figma](https://www.figma.com/@mauricio_dcce0f)
 
-##### I am Mauricio Manuel F. Bergancia, a computer science student from West Visayas State University. I love staring unendlessly on any digital screens.
-________________________________________________________________________________________
+### In daily use
+- **[Krate](https://mauriciomanuelbergancia.web.app/work/krate)**: point of sale, inventory and store credit for a hardware store. React, Cloud Run, Firestore.
+- **[Tether](https://mauriciomanuelbergancia.web.app/work/tether)**: an RFID and QR school gate that texts parents. Flutter, Firebase.
+- **[Synqro](https://mauriciomanuelbergancia.web.app/work/synqro)**: order tracking for a print shop. Flutter, Firebase, TypeScript.
 
+These repos are private because they run real businesses and a school. The case studies show how they were built.
 
-### Currently working on...
+### Code you can read
+- **[ariarian](https://github.com/Mauricio1408/ariarian)**: asset management prototype for DOST. Next.js, React, Motion.
+- **[espas-you-prototype](https://github.com/Mauricio1408/espas-you-prototype)**: a two-sided rental app prototype. React, TypeScript, Motion.
 
-![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=Mauricio1408&repo=Intro-to-Artificial-Intelligence)   ![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Mauricio1408&repo=Object-Oriented-Programming)
-____________________________________________________________________________________________
-
-
-### Recent works 🥳
-
-![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=Mauricio1408&repo=CCS-221)     ![ReadMe Card](https://github-readme-stats.vercel.app/api/pin/?username=Mauricio1408&repo=CC-203)
-
------------------------------------------------------------------------------------------------
-### 🧑‍💻 Coding Experience
-- C++
-- C
-- Python
-- Java
-- Javascript
-- HTML
-- CSS
-
-___________________________________________________________________________________________
-
-
-
-### :service_dog: Pet
-
-![Image of my dog at home <3](<Bingo's pic.jpg>)
-
-___________________________________________________________________________________________
-
-### Reach me @:
-
-Facebook: [Mauricio Manuel Bergancia](https://web.facebook.com/mau.bergancia.7/)<br>
-Instagram: [@beers_gunz_cia](https://web.facebook.com/mau.bergancia.7/)<br>
-Twitter: [@merry_maurt](https://web.facebook.com/mau.bergancia.7/)<br>
-
-
-
-
+BS Computer Science (AI), summa cum laude, West Visayas State University, 2026.
