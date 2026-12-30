@@ -15,4 +15,4 @@ These repos are private because they run real businesses and a school. The case 
 - **[ariarian](https://github.com/Mauricio1408/ariarian)**: asset management prototype for DOST. Next.js, React, Motion.
 - **[espas-you-prototype](https://github.com/Mauricio1408/espas-you-prototype)**: a two-sided rental app prototype. React, TypeScript, Motion.
 
-BS Computer Science (AI), summa cum laude, West Visayas State University, 2026.
+BS Computer Science (AI), West Visayas State University, 2026.
